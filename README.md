@@ -6,9 +6,9 @@ the study examined whether different prompting approaches could influence how AI
 
 i compared three prompt conditions:
 
-# - Baseline: Standard AI responses without additional guidance.
-# - NVC-inspired: Prompts informed by Nonviolent Communication principles.
-# - Power-aware: Prompts designed to account for power dynamics and differences in workplace conflict severity.
+- Baseline: Standard AI responses without additional guidance.
+- NVC-inspired: Prompts informed by Nonviolent Communication principles.
+- Power-aware: Prompts designed to account for power dynamics and differences in workplace conflict severity.
 
 the evaluation used 12 constructed workplace-conflict scenario variants across three severity levels: ordinary workplace friction, legitimate grievances, and serious misconduct. I tested two AI models, Claude Opus 5.5 and GPT-6.
 
